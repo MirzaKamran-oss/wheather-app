@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mirza Kamran - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav-bar">
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="section home-section">
+    <h1>Hello, I'm Mirza Kamran</h1>
+    <p>Computer Science Student | Aspiring Developer</p>
+  </section>
+
+  <section id="about" class="section about-section">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate computer science student eager to learn and build exciting projects.
+      Skilled in JavaScript, Python, and web development technologies.
+    </p>
+  </section>
+
+  <section id="projects" class="section projects-section">
+    <h2>Projects</h2>
+    <div class="project-list">
+      <div class="project-card">
+        <h3>Project 1 - Weather App</h3>
+        <p>A simple weather app fetching data from API with clean UI.</p>
+      </div>
+      <div class="project-card">
+        <h3>Project 2 - Tic Tac Toe Game</h3>
+        <p>Classic game built using JavaScript and HTML canvas.</p>
+      </div>
+      <div class="project-card">
+        <h3>Project 3 - Portfolio Website</h3>
+        <p>This portfolio website with smooth scrolling and responsive design.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact-section">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <label for="name">Name:</label><br />
+      <input type="text" id="name" name="name" placeholder="Your name" required /><br />
+
+      <label for="email">Email:</label><br />
+      <input type="email" id="email" name="email" placeholder="Your email" required /><br />
+
+      <label for="message">Message:</label><br />
+      <textarea id="message" name="message" rows="4" placeholder="Your message" required></textarea><br />
+
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="formMessage" class="form-message"></p>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Mirza Kamran. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
